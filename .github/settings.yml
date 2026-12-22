@@ -29,3 +29,7 @@ labels:
     old_name: security
     color: b60205
     description: Security-related issue or update
+  - name: wont-fix 🤷
+    old_name: wontfix
+    color: cfd3d7
+    description: This will not be worked on
